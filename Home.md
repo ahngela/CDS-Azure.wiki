@@ -3,19 +3,19 @@
 검색링크:https://learn.microsoft.com/ko-kr/search
 
 ### [간보기]
-CSP의 Global/Regional/Zonal 서비스 개념 이해 문제: https://learn.microsoft.com/en-us/azure/reliability/regions-nonregional-services
-PaaS DBMS의 특성 이해: https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql
-Azure Resource Network 접근 제어 및 Private 구성
-https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints
+1. CSP의 Global/Regional/Zonal 서비스 개념 이해 문제: https://learn.microsoft.com/en-us/azure/reliability/regions-nonregional-services
+2. PaaS DBMS의 특성 이해: https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview?view=azuresql
+3. Azure Resource Network 접근 제어 및 Private 구성
+* https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints
 https://learn.microsoft.com/en-us/azure/private-link/disable-private-endpoint-network-policy?tabs=network-policy-portal
-각 Azure 자원의 가용성 구성의 특징에 대한 이해
-Availability Set https://learn.microsoft.com/en-us/azure/virtual-machines/availability-set-overview
-LB : https://learn.microsoft.com/en-us/azure/reliability/reliability-load-balancer?toc=%2Fazure%2Fload-balancer%2Ftoc.json&bc=%2Fazure%2Fload-balancer%2Fbreadcrumb%2Ftoc.json
-VPN Gateway: https://learn.microsoft.com/ko-kr/azure/vpn-gateway/vpn-gateway-about-vpngateways
+4. 각 Azure 자원의 가용성 구성의 특징에 대한 이해
+* Availability Set https://learn.microsoft.com/en-us/azure/virtual-machines/availability-set-overview
+* LB : https://learn.microsoft.com/en-us/azure/reliability/reliability-load-balancer?toc=%2Fazure%2Fload-balancer%2Ftoc.json&bc=%2Fazure%2Fload-balancer%2Fbreadcrumb%2Ftoc.json
+* VPN Gateway: https://learn.microsoft.com/ko-kr/azure/vpn-gateway/vpn-gateway-about-vpngateways
 
 ### [출제동향]
 * Azure Resource RBAC Policy: 관리그룹 및 구도에 계층형 구조에 따른 사용자권한 제어
-* > (https://learn.microsoft.com/ko-kr/azure/role-based-access-control/scope-overview)
+* (https://learn.microsoft.com/ko-kr/azure/role-based-access-control/scope-overview)
 Azure Storage Account(Object Storage) Tier 별 특성
 (https://learn.microsoft.com/ko-kr/azure/storage/blobs/access-tiers-overview)
 Azure Storage Account Life Cycle Event 활용법: Event 처리를 위한 구성방법, 데이터 유지관리 등 자동화 기능에 대한 이해
